@@ -1100,6 +1100,17 @@
                 <p class="docs-setting__when">Так покупатель листает без перезагрузок и дольше не уходит со страницы. Если сервер слабый и товары грузятся медленно, оставьте выключенным: останутся только номера страниц.</p>
               </div>
             </div>
+
+            <div class="docs-setting" id="setting-polosa-pod-karuselyami" data-field="theme_vita_carousel_scrollbar">
+              <div class="docs-setting__card">
+                <div class="docs-setting__header">
+                  <h3 class="docs-setting__title">Полоса под каруселями товаров</h3>
+                  <span class="docs-setting__badge docs-setting__badge--switch">Переключатель</span>
+                </div>
+                <p class="docs-setting__what">Переключатель «Показывать полосу под каруселью» выводит тонкую полосу с ползунком под каруселями товаров: каталог на главной, новинки и хиты, похожие товары. Выключенный переключатель убирает полосу во всех этих блоках сразу.</p>
+                <p class="docs-setting__when">Листание стрелками и свайпом работает и без полосы — она только показывает, сколько товаров ещё впереди. Пример: на главной с тремя каруселями полоса добавляет три тонкие линии под рядами; если они спорят с оформлением, выключите переключатель, и блоки останутся листаемыми.</p>
+              </div>
+            </div>
           </div>
 
           <div class="docs-group" id="catalog-subcategories" data-ai-module="vita_theme" data-ai-map="Расширения → Шаблоны → Вита → Изображения; Шаблон Вита → Панель настроек → Каталог → Страница категории">
@@ -1273,14 +1284,25 @@
               </div>
             </div>
 
-            <div class="docs-setting" id="setting-tsveta-knopok-v-kartochke" data-field="theme_vita_buy_icon theme_vita_buy_icon_image theme_vita_color_buy_btn_bg theme_vita_color_buy_btn_text theme_vita_color_buy_btn_hover_bg theme_vita_color_buy_btn_hover_text theme_vita_color_wishlist_btn_bg theme_vita_color_wishlist_btn_border theme_vita_color_wishlist_btn_icon theme_vita_color_wishlist_btn_active_bg theme_vita_color_wishlist_btn_active_border theme_vita_color_wishlist_btn_active_icon theme_vita_color_compare_btn_bg theme_vita_color_compare_btn_border theme_vita_color_compare_btn_icon theme_vita_color_compare_btn_active_bg theme_vita_color_compare_btn_active_border theme_vita_color_compare_btn_active_icon">
+            <div class="docs-setting" id="setting-tsveta-knopok-v-kartochke" data-field="theme_vita_buy_icon theme_vita_buy_icon_image theme_vita_color_buy_btn_bg theme_vita_color_buy_btn_text theme_vita_color_buy_btn_hover_bg theme_vita_color_buy_btn_hover_text theme_vita_color_buy_btn_border theme_vita_buy_btn_border_width theme_vita_color_wishlist_btn_bg theme_vita_color_wishlist_btn_border theme_vita_color_wishlist_btn_icon theme_vita_color_wishlist_btn_active_bg theme_vita_color_wishlist_btn_active_border theme_vita_color_wishlist_btn_active_icon theme_vita_color_compare_btn_bg theme_vita_color_compare_btn_border theme_vita_color_compare_btn_icon theme_vita_color_compare_btn_active_bg theme_vita_color_compare_btn_active_border theme_vita_color_compare_btn_active_icon">
               <div class="docs-setting__card">
                 <div class="docs-setting__header">
                   <h3 class="docs-setting__title">Цвета кнопок в карточке</h3>
                   <span class="docs-setting__badge docs-setting__badge--color">Палитра</span>
                 </div>
-                <p class="docs-setting__what">У кнопки «Купить» на карточке настраиваются иконка и цвета: фон, текст и состояние при наведении. Отдельно настраиваются цвета кнопок «В закладки» и «В сравнение» — у каждой свой фон, рамка и значок, а под ними ещё три поля для выбранного товара: фон, рамка и значок у кнопки, когда товар уже отложен или уже сравнивается. Поэтому наведение на чужие карточки не перекрашивает отмеченный товар. По умолчанию отмеченное сердце красное на светлой подложке.</p>
+                <p class="docs-setting__what">У кнопки «Купить» на карточке настраиваются иконка и цвета: фон, текст, состояние при наведении, а также цвет рамки и её толщина — от 0 до 4 пикселей, по умолчанию 0, то есть без рамки. Отдельно настраиваются цвета кнопок «В закладки» и «В сравнение» — у каждой свой фон, рамка и значок, а под ними ещё три поля для выбранного товара: фон, рамка и значок у кнопки, когда товар уже отложен или уже сравнивается. Поэтому наведение на чужие карточки не перекрашивает отмеченный товар. По умолчанию отмеченное сердце красное на светлой подложке.</p>
                 <p class="docs-setting__when">В каждой карточке должна быть одна громкая кнопка — «Купить». Сердечки и весы — в тихих серых тонах: полезно, но не должно отвлекать от покупки.</p>
+              </div>
+            </div>
+
+            <div class="docs-setting" id="setting-obshchiy-vid-knopok" data-field="theme_vita_color_btn_bg theme_vita_color_btn_text theme_vita_color_btn_border theme_vita_btn_border_width theme_vita_color_btn_hover_bg theme_vita_color_btn_hover_text">
+              <div class="docs-setting__card">
+                <div class="docs-setting__header">
+                  <h3 class="docs-setting__title">Общий вид кнопок</h3>
+                  <span class="docs-setting__badge docs-setting__badge--color">Палитра</span>
+                </div>
+                <p class="docs-setting__what">Палитра всех кнопок витрины, кроме «Купить»: «Фон кнопок», «Текст на кнопках», «Цвет рамки кнопок» и «Толщина рамки кнопок (px)» — от 0 до 4 пикселей, по умолчанию 1. Ниже два цвета наведения: фон и текст кнопки под курсором. Кнопка «Купить» настраивается отдельно — своей палитрой в карточке товара.</p>
+                <p class="docs-setting__when">Пример: белый фон, чёрный текст и рамка 1 пиксель — кнопки не спорят с «Купить»; для цветного бренда поставьте фон в акцент, текст в белый, а рамку в 0 — кнопка станет залитой. Проверяйте контраст текста с фоном: пара ниже 4.5:1 читается плохо.</p>
               </div>
             </div>
 
@@ -2171,13 +2193,13 @@
             <h2 class="docs-group__title">Цвета подвала</h2>
             <p class="docs-group__intro">Цвета подвала подбираются отдельно от остального сайта.</p>
 
-            <div class="docs-setting" id="setting-tsvetovaya-skhema-podvala" data-field="theme_vita_footer_bg theme_vita_footer_title_color theme_vita_footer_text_color theme_vita_footer_link_color theme_vita_footer_link_hover_color theme_vita_footer_border_color theme_vita_footer_bottom_text_color theme_vita_footer_bottom_link_color">
+            <div class="docs-setting" id="setting-tsvetovaya-skhema-podvala" data-field="theme_vita_footer_bg theme_vita_footer_title_color theme_vita_footer_text_color theme_vita_footer_link_color theme_vita_footer_link_hover_color theme_vita_footer_border_color theme_vita_footer_bottom_text_color theme_vita_footer_bottom_link_color theme_vita_footer_border_top_color theme_vita_footer_border_top_width theme_vita_footer_border_bottom_color theme_vita_footer_border_bottom_width">
               <div class="docs-setting__card">
                 <div class="docs-setting__header">
                   <h3 class="docs-setting__title">Цветовая схема подвала</h3>
                   <span class="docs-setting__badge docs-setting__badge--color">Палитра</span>
                 </div>
-                <p class="docs-setting__what">Восемь полей: фон подвала, цвет заголовков колонок, цвет текста, цвет ссылок, цвет ссылок и иконок при наведении, цвет разделителей и границ, цвет текста авторских прав и цвет ссылок в копирайте. Для тёмной темы те же восемь полей и переключатель живут на вкладке «Тёмная тема» — отдельно от этих.</p>
+                <p class="docs-setting__what">Двенадцать полей: фон подвала, цвет заголовков колонок, цвет текста, цвет ссылок, цвет ссылок и иконок при наведении, цвет разделителей и границ, цвет текста авторских прав и цвет ссылок в копирайте. Ещё две пары задают линии над подвалом и под ним: цвет и толщина от 0 до 12 пикселей — верхняя по умолчанию 1 пиксель, нижняя 0, то есть линии нет; пустой цвет берётся из цвета разделителей. Для тёмной темы те же восемь полей и переключатель живут на вкладке «Тёмная тема» — отдельно от этих.</p>
                 <p class="docs-setting__when">Тёмный подвал под светлым сайтом визуально завершает страницу. Пастельные магазины часто выбирают светлый подвал в тон. Пример: тёмно-графитовый фон, белые заголовки, светло-серый текст и зелёные ссылки в тон кнопкам; для строки копирайта — чуть приглушённый текст и более светлые ссылки.</p>
               </div>
             </div>
@@ -2454,6 +2476,39 @@
                 <p class="docs-setting__when">Скругления влияют на восприятие магазина. Прямые углы — техника и корпоративный стиль. 4 px — классика, подходит большинству товаров. 8 px — современный стиль маркетплейсов. 20 px — мягкий, игровой стиль: игрушки, молодёжная одежда.</p>
                 <div class="docs-setting__meta">
                   <span class="docs-setting__meta-item"><span class="docs-setting__meta-label">По умолчанию:</span> <span class="docs-setting__meta-value">4px</span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="docs-setting" id="setting-poverkhnosti" data-field="theme_vita_style_mode">
+              <div class="docs-setting__card">
+                <div class="docs-setting__header">
+                  <h3 class="docs-setting__title">Поверхности</h3>
+                  <span class="docs-setting__badge docs-setting__badge--switch">Переключатель</span>
+                </div>
+                <p class="docs-setting__what">Поле «Поверхности» на той же вкладке: «Объёмные карточки» оставляют тени и заливку, «Плоские поверхности» убирают и тени, и заливку — остаются фон страницы и границы. Работает в паре с контурным слоем: у плоских карточек тонкая линия становится главным разделителем.</p>
+                <p class="docs-setting__when">Пример: плоские поверхности вместе с контурным слоем дают каталог в духе печатного справочника — ровные строки и тонкие линии вместо теней. Если карточки должны выделяться на фоне, оставьте объёмные: по умолчанию выбраны они.</p>
+                <div class="docs-setting__meta">
+                  <span class="docs-setting__meta-item"><span class="docs-setting__meta-label">По умолчанию:</span> <span class="docs-setting__meta-value">Объёмные карточки</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="docs-group" id="design-outline" data-ai-module="vita_theme" data-ai-map="Шаблон Вита → Панель настроек → Дизайн и стили → Контур">
+            <h2 class="docs-group__title">Контурный слой</h2>
+            <p class="docs-group__intro">Вкладка «Контур»: светлая поверхность, чёрный текст и тонкие линии вместо теней. Слой действует только в светлой теме — тёмная остаётся такой, как настроена.</p>
+
+            <div class="docs-setting" id="setting-konturnyy-sloy" data-field="theme_vita_outline_status theme_vita_outline_ink theme_vita_outline_muted theme_vita_outline_line theme_vita_outline_surface theme_vita_outline_canvas theme_vita_outline_hover">
+              <div class="docs-setting__card">
+                <div class="docs-setting__header">
+                  <h3 class="docs-setting__title">Включение и шесть цветов контура</h3>
+                  <span class="docs-setting__badge docs-setting__badge--color">Переключатель + палитра</span>
+                </div>
+                <p class="docs-setting__what">Переключатель «Включить контурный слой» отдаёт карточкам, кнопкам, фильтрам, странице товара, корзине и подвалу тонкие контуры и кнопки-пилюли. Шесть цветов задают его палитру: «Чернила» — текст и заливка кнопок, «Приглушённый текст» — подписи и второстепенные строки, «Линии и контуры» — рамки и разделители, «Поверхность карточек» — фон карточек, «Светлая подложка» — фон страницы, «Подсветка наведения» — карточка и строка под курсором.</p>
+                <p class="docs-setting__when">Пример: белые карточки на светло-серой подложке, чёрный текст и линия в один пиксель вместо тени — каталог читается как каталог, а не как набор плиток. Кнопки «Купить» сохраняют свою палитру из раздела «Каталог», поэтому слой не перекрашивает главную кнопку. По умолчанию слой выключен.</p>
+                <div class="docs-setting__meta">
+                  <span class="docs-setting__meta-item"><span class="docs-setting__meta-label">По умолчанию:</span> <span class="docs-setting__meta-value">выключен</span></span>
                 </div>
               </div>
             </div>
